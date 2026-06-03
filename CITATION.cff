@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use the Pro Sound Effects AI/ML sample, please cite it as below."
+title: "Pro Sound Effects — AI/ML Sample Dataset"
+authors:
+  - name: "Pro Sound Effects"
+type: dataset
+year: 2026
+url: "https://huggingface.co/datasets/ProSoundEffects/pse-audio-sfx-dataset"
+repository-code: "https://github.com/ProSoundEffects/pse-audio-sample"
+license-url: "https://huggingface.co/datasets/ProSoundEffects/pse-audio-sfx-dataset/blob/main/LICENSE"
